@@ -4,14 +4,20 @@ A small always-on-top window that holds your reusable prompts. Think of it as an
 editable clipboard box: keep the prompts you retype constantly in one place, and
 click one to copy it.
 
-Native on Windows, macOS and Linux via [Tauri](https://tauri.app) — a single
-binary of a few megabytes, not a bundled browser.
+Native on Windows, macOS and Linux via [Tauri](https://tauri.app) — it draws its
+UI with the webview your system already has, so the download is a couple of
+megabytes rather than a bundled browser.
 
 ### ⬇ [Get the latest release](../../releases/latest)
 
 Windows gets an installer (`.exe`, or `.msi` for scripted installs); macOS gets a
 universal `.dmg` that runs on both Apple Silicon and Intel; Linux gets an
 `.AppImage` and a `.deb`.
+
+On Debian or Ubuntu, take the `.deb` — it uses the system WebKit and is about
+2 MB. The `.AppImage` runs on any distribution and is about 80 MB, because it
+cannot assume an unknown system has a webview and so carries its own. The size
+gap is that, and nothing else.
 
 ## What it does
 
